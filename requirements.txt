@@ -1,0 +1,16 @@
+torch==2.2.1
+torchvision==0.17.1
+torchaudio==2.2.1
+numpy==1.26.4
+pandas==2.2.2
+scikit-learn==1.4.2
+matplotlib==3.9.2
+seaborn==0.13.2
+reportlab==4.2.3
+fpdf2==2.7.9
+python-dotenv==1.0.1
+tqdm==4.67.1
+transformers==4.38.2
+sentence-transformers==2.7.0
+Flask==3.0.2
+google-generativeai
